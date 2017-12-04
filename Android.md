@@ -1,6 +1,6 @@
 Small, but may usefull stuff for androids..
 
-==== Galaxy S3 Mini - locked and recovery not avaible but factory-reset wanted ====
+## Galaxy S3 Mini - locked and recovery not avaible but factory-reset wanted
 Well, i became phones out of electro-trash. One of these was the Galaxy S3 Mini, which was locked.
 
 Now, you usually could press "Vol Up + Power + Home" to access recovery and do a factory reset there - i just don't reach this, don't know why. Also a TWRP-Installation was just not reachable.
